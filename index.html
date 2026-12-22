@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Snack Zellige | Menu et commande</title>
+<meta name="description" content="Tacos, tajines et jus frais, à table ou à emporter.">
+<meta name="theme-color" content="#1f3fbf">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="demo" class="demo" hidden></div>
+<header class="hero">
+  <div class="wrap">
+    <div class="top"><span id="status" class="status"></span><button id="lang" class="lang" type="button"></button></div>
+    <h1 id="name"></h1>
+    <p id="tagline"></p>
+    <p id="table" class="table" hidden></p>
+  </div>
+</header>
+<nav class="cats"><div class="wrap" id="cats"></div></nav>
+<main class="wrap" id="menu"></main>
+<footer><div class="wrap" id="info"></div></footer>
+<button id="bar" class="bar" type="button" hidden></button>
+<dialog id="cart" aria-labelledby="cartTitle">
+  <form id="form" novalidate>
+    <div class="dhead"><h2 id="cartTitle"></h2><button type="button" id="close" class="x">×</button></div>
+    <div id="lines"></div>
+    <p class="total"><span id="totalLabel"></span><strong id="total"></strong></p>
+    <fieldset id="modes"></fieldset>
+    <label id="fName"><span></span><input name="name" autocomplete="name" maxlength="60"></label>
+    <label id="fTable"><span></span><input name="table" inputmode="numeric" maxlength="5"></label>
+    <label id="fAddress"><span></span><input name="address" autocomplete="street-address" maxlength="160"></label>
+    <label id="fNote"><span></span><input name="note" maxlength="160"></label>
+    <p id="error" class="error" role="alert"></p>
+    <button id="send" class="send" type="submit"></button>
+  </form>
+</dialog>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
